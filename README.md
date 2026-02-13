@@ -1,5 +1,7 @@
-# Weather API (FastAPI + Redis + Visual Crossing)
+# Project Page URL
+https://roadmap.sh/projects/weather-api-wrapper-service
 
+# Weather API (FastAPI + Redis + Visual Crossing)
 Simple weather API that fetches live weather data from Visual Crossing, caches responses in Redis, and applies request rate limiting.
 
 ## Features
